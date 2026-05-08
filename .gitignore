@@ -1,0 +1,31 @@
+# Visual Studio hidden folder
+.vs/
+
+# Build output folders
+x64/
+Debug/
+Release/
+Win32/
+
+# Visual Studio build files
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+*.idb
+*.ipch
+*.iobj
+*.ipdb
+*.recipe
+
+# User-specific files
+*.user
+*.suo
+*.VC.db
+*.opendb
+
+# Temporary files
+*.tmp
+*.cache
